@@ -50,6 +50,9 @@ This is an analysis that shows the report date and outcome of 10 diseases over t
 3. Greater efforts should be directed toward preventing and managing Marburg virus disease and Cholera, since they recorded the highest number of deaths. This includes early detection, isolation of cases, improved water sanitation, and emergency preparedness.
 4. Health authorities should strengthen disease surveillance and reporting systems to ensure consistent and accurate monitoring of disease trends over time.
 
+## DATASET:
+[DATA](https://github.com/0xtonyandrew1/NIGERIAN-HEALTH-ANALYSIS/tree/main)
+
 ## CONNECT WITH ME;
 [LINKEDIN](https://www.linkedin.com/in/anthony-azubuike-38601332b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
 
